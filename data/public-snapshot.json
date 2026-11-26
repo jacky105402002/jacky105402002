@@ -2,11 +2,11 @@
   "schemaVersion": "1.0.0",
   "login": "jacky105402002",
   "status": "ok",
-  "sourceDate": "2026-11-25",
-  "lastSuccessfulFetchAt": "2026-11-25T08:49:44.726Z",
+  "sourceDate": "2026-11-26",
+  "lastSuccessfulFetchAt": "2026-11-26T08:35:56.816Z",
   "period": {
     "from": "2025-12-01",
-    "through": "2026-11-25"
+    "through": "2026-11-26"
   },
   "repositoryScope": "public-owned-nonfork-unarchived",
   "contributionScope": "github-visible-including-public-anonymous-counts",
@@ -252,6 +252,15 @@
       "stars": 2,
       "languagesBytes": {
         "Python": 76346
+      }
+    },
+    {
+      "name": "spec-miner-modular",
+      "url": "https://github.com/jacky105402002/spec-miner-modular",
+      "description": "它會按業務模組 → 個別功能建立資料夾。每個功能都有前台 UIUX、後台、API、資料庫四層分冊，以及 SDD 設計說明、BDD 驗收情境和可編輯的 Draw.io。群組圖打開就能看到各功能怎麼跑，切到個別頁籤可看操作步驟、判斷分支、資料讀寫和失敗結果。  只提供網址時，會先整理實際可觀察的畫面和行為，並在各分冊標明還缺什麼證據。有程式碼時，就能沿著畫面、路由、服務和資料結構追查。",
+      "stars": 0,
+      "languagesBytes": {
+        "Python": 6195
       }
     },
     {
@@ -2080,49 +2089,54 @@
       "date": "2026-11-25",
       "count": 0,
       "level": "NONE"
+    },
+    {
+      "date": "2026-11-26",
+      "count": 2,
+      "level": "SECOND_QUARTILE"
     }
   ],
   "contributionTotals": {
-    "calendar": 144,
-    "commits": 115,
+    "calendar": 146,
+    "commits": 116,
     "issues": 1,
     "pullRequests": 5,
     "reviews": 0
   },
   "currentRepositoryTotals": {
-    "repositoryCount": 28,
+    "repositoryCount": 29,
     "stars": 6
   },
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 432317,
-      "percent": 32.6
+      "percent": 32.4
     },
     {
       "name": "TypeScript",
       "bytes": 402374,
-      "percent": 30.3
+      "percent": 30.2
     },
     {
       "name": "HTML",
       "bytes": 242968,
-      "percent": 18.3
+      "percent": 18.2
     },
     {
       "name": "CSS",
       "bytes": 133372,
-      "percent": 10.1
+      "percent": 10
     },
     {
       "name": "Python",
-      "bytes": 105707,
-      "percent": 8
+      "bytes": 111902,
+      "percent": 8.4
     },
     {
       "name": "其他",
       "bytes": 9861,
-      "percent": 0.7
+      "percent": 0.8
     }
   ],
   "months": [
@@ -2183,13 +2197,13 @@
     },
     {
       "month": "2026-11",
-      "count": 3,
+      "count": 5,
       "isPartial": true
     }
   ],
   "streak": {
-    "current": 0,
-    "currentThrough": null,
+    "current": 1,
+    "currentThrough": "2026-11-26",
     "longestInPeriod": 6,
     "startBoundaryReached": false
   }
