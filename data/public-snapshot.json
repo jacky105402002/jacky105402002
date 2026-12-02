@@ -2,11 +2,11 @@
   "schemaVersion": "1.0.0",
   "login": "jacky105402002",
   "status": "ok",
-  "sourceDate": "2026-12-01",
-  "lastSuccessfulFetchAt": "2026-12-01T16:16:04.872Z",
+  "sourceDate": "2026-12-02",
+  "lastSuccessfulFetchAt": "2026-12-02T21:43:07.960Z",
   "period": {
     "from": "2026-01-01",
-    "through": "2026-12-01"
+    "through": "2026-12-02"
   },
   "repositoryScope": "public-owned-nonfork-unarchived",
   "contributionScope": "github-visible-including-public-anonymous-counts",
@@ -83,8 +83,8 @@
         "Batchfile": 137,
         "CSS": 5417,
         "Dockerfile": 294,
-        "HTML": 18290,
-        "JavaScript": 117077,
+        "HTML": 19867,
+        "JavaScript": 122717,
         "PowerShell": 3503
       }
     },
@@ -1964,11 +1964,16 @@
       "date": "2026-12-01",
       "count": 0,
       "level": "NONE"
+    },
+    {
+      "date": "2026-12-02",
+      "count": 3,
+      "level": "SECOND_QUARTILE"
     }
   ],
   "contributionTotals": {
-    "calendar": 145,
-    "commits": 116,
+    "calendar": 148,
+    "commits": 119,
     "issues": 1,
     "pullRequests": 5,
     "reviews": 0
@@ -1980,17 +1985,17 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 432317,
-      "percent": 32.4
+      "bytes": 437957,
+      "percent": 32.7
     },
     {
       "name": "TypeScript",
       "bytes": 402374,
-      "percent": 30.2
+      "percent": 30
     },
     {
       "name": "HTML",
-      "bytes": 242968,
+      "bytes": 244545,
       "percent": 18.2
     },
     {
@@ -2006,7 +2011,7 @@
     {
       "name": "其他",
       "bytes": 9861,
-      "percent": 0.8
+      "percent": 0.7
     }
   ],
   "months": [
@@ -2067,13 +2072,13 @@
     },
     {
       "month": "2026-12",
-      "count": 0,
+      "count": 3,
       "isPartial": true
     }
   ],
   "streak": {
-    "current": 0,
-    "currentThrough": null,
+    "current": 1,
+    "currentThrough": "2026-12-02",
     "longestInPeriod": 6,
     "startBoundaryReached": false
   }
