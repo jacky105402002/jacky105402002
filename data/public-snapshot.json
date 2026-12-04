@@ -2,11 +2,11 @@
   "schemaVersion": "1.0.0",
   "login": "jacky105402002",
   "status": "ok",
-  "sourceDate": "2026-12-02",
-  "lastSuccessfulFetchAt": "2026-12-02T21:43:07.960Z",
+  "sourceDate": "2026-12-04",
+  "lastSuccessfulFetchAt": "2026-12-04T01:13:16.933Z",
   "period": {
     "from": "2026-01-01",
-    "through": "2026-12-02"
+    "through": "2026-12-04"
   },
   "repositoryScope": "public-owned-nonfork-unarchived",
   "contributionScope": "github-visible-including-public-anonymous-counts",
@@ -83,8 +83,8 @@
         "Batchfile": 137,
         "CSS": 5417,
         "Dockerfile": 294,
-        "HTML": 19867,
-        "JavaScript": 122717,
+        "HTML": 27897,
+        "JavaScript": 121873,
         "PowerShell": 3503
       }
     },
@@ -1969,11 +1969,21 @@
       "date": "2026-12-02",
       "count": 3,
       "level": "SECOND_QUARTILE"
+    },
+    {
+      "date": "2026-12-03",
+      "count": 2,
+      "level": "SECOND_QUARTILE"
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0,
+      "level": "NONE"
     }
   ],
   "contributionTotals": {
-    "calendar": 148,
-    "commits": 119,
+    "calendar": 150,
+    "commits": 121,
     "issues": 1,
     "pullRequests": 5,
     "reviews": 0
@@ -1985,28 +1995,28 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 437957,
-      "percent": 32.7
+      "bytes": 437113,
+      "percent": 32.4
     },
     {
       "name": "TypeScript",
       "bytes": 402374,
-      "percent": 30
+      "percent": 29.9
     },
     {
       "name": "HTML",
-      "bytes": 244545,
-      "percent": 18.2
+      "bytes": 252575,
+      "percent": 18.8
     },
     {
       "name": "CSS",
       "bytes": 133372,
-      "percent": 10
+      "percent": 9.9
     },
     {
       "name": "Python",
       "bytes": 111902,
-      "percent": 8.4
+      "percent": 8.3
     },
     {
       "name": "其他",
@@ -2072,13 +2082,13 @@
     },
     {
       "month": "2026-12",
-      "count": 3,
+      "count": 5,
       "isPartial": true
     }
   ],
   "streak": {
-    "current": 1,
-    "currentThrough": "2026-12-02",
+    "current": 2,
+    "currentThrough": "2026-12-03",
     "longestInPeriod": 6,
     "startBoundaryReached": false
   }
