@@ -2,11 +2,11 @@
   "schemaVersion": "1.0.0",
   "login": "jacky105402002",
   "status": "ok",
-  "sourceDate": "2026-12-04",
-  "lastSuccessfulFetchAt": "2026-12-04T01:13:16.933Z",
+  "sourceDate": "2026-12-05",
+  "lastSuccessfulFetchAt": "2026-12-05T08:01:36.367Z",
   "period": {
     "from": "2026-01-01",
-    "through": "2026-12-04"
+    "through": "2026-12-05"
   },
   "repositoryScope": "public-owned-nonfork-unarchived",
   "contributionScope": "github-visible-including-public-anonymous-counts",
@@ -177,6 +177,13 @@
       "name": "engineer-post-writer",
       "url": "https://github.com/jacky105402002/engineer-post-writer",
       "description": "",
+      "stars": 0,
+      "languagesBytes": {}
+    },
+    {
+      "name": "glimmerkeep-99",
+      "url": "https://github.com/jacky105402002/glimmerkeep-99",
+      "description": "A habit-building RPG where real-life actions power card battles across 99 floors.",
       "stars": 0,
       "languagesBytes": {}
     },
@@ -1977,19 +1984,24 @@
     },
     {
       "date": "2026-12-04",
+      "count": 4,
+      "level": "THIRD_QUARTILE"
+    },
+    {
+      "date": "2026-12-05",
       "count": 0,
       "level": "NONE"
     }
   ],
   "contributionTotals": {
-    "calendar": 150,
-    "commits": 121,
+    "calendar": 154,
+    "commits": 124,
     "issues": 1,
     "pullRequests": 5,
     "reviews": 0
   },
   "currentRepositoryTotals": {
-    "repositoryCount": 29,
+    "repositoryCount": 30,
     "stars": 6
   },
   "languages": [
@@ -2082,13 +2094,13 @@
     },
     {
       "month": "2026-12",
-      "count": 5,
+      "count": 9,
       "isPartial": true
     }
   ],
   "streak": {
-    "current": 2,
-    "currentThrough": "2026-12-03",
+    "current": 3,
+    "currentThrough": "2026-12-04",
     "longestInPeriod": 6,
     "startBoundaryReached": false
   }
