@@ -44,22 +44,22 @@
   <img src="assets/generated/overview.svg" alt="154 次可見貢獻（近 12 個月份）；30 個公開原創專案（目前，排除封存專案）；6 顆 Stars（上述專案目前累計）" width="720">
 </picture>
 
-貢獻期間：**2026-01-01 — 2026-12-05**（含本月）。專案與 Stars 為目前值，排除 fork 與封存專案。
+貢獻期間：**2026-01-01 — 2026-12-06**（含本月）。專案與 Stars 為目前值，排除 fork 與封存專案。
 
 程式碼以 **JavaScript、TypeScript、HTML** 為主；依公開原創專案的程式碼量統計，不代表熟練度。
 
 <details>
 <summary>展開活動圖表</summary>
 
-![活動摘要，2026-01-01 至 2026-12-05；另附文字數據](assets/generated/activity.svg)
+![活動摘要，2026-01-01 至 2026-12-06；另附文字數據](assets/generated/activity.svg)
 
-![連續貢獻，2026-01-01 至 2026-12-05；另附文字數據](assets/generated/streak.svg)
+![連續貢獻，2026-01-01 至 2026-12-06；另附文字數據](assets/generated/streak.svg)
 
-![語言分布，2026-01-01 至 2026-12-05；另附文字數據](assets/generated/languages.svg)
+![語言分布，2026-01-01 至 2026-12-06；另附文字數據](assets/generated/languages.svg)
 
-![每月貢獻，2026-01-01 至 2026-12-05；另附文字數據](assets/generated/monthly.svg)
+![每月貢獻，2026-01-01 至 2026-12-06；另附文字數據](assets/generated/monthly.svg)
 
-![每日貢獻日曆，2026-01-01 至 2026-12-05；另附文字數據](assets/generated/calendar.svg)
+![每日貢獻日曆，2026-01-01 至 2026-12-06；另附文字數據](assets/generated/calendar.svg)
 
 </details>
 
@@ -79,8 +79,8 @@
 | Review 貢獻 | 0 |
 | 目前公開原創專案 | 30 |
 | 目前 Stars | 6 |
-| 目前連續天數 | 3 |
-| 連續天數截至 | 2026-12-04 |
+| 目前連續天數 | 0 |
+| 連續天數截至 | 今日與昨日皆無貢獻 |
 | 期間內最長連續天數 | 6 |
 
 | 月份 | 貢獻 | 狀態 |
@@ -448,7 +448,8 @@
 | 2026-12-03 | 2 |
 | 2026-12-04 | 4 |
 | 2026-12-05 | 0 |
+| 2026-12-06 | 0 |
 
 </details>
 
-<sub>最後更新：2026/12/05 16:01（台灣時間）</sub>
+<sub>最後更新：2026/12/06 15:48（台灣時間）</sub>
