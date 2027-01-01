@@ -2,11 +2,11 @@
   "schemaVersion": "1.0.0",
   "login": "jacky105402002",
   "status": "ok",
-  "sourceDate": "2026-12-31",
-  "lastSuccessfulFetchAt": "2026-12-31T06:49:48.606Z",
+  "sourceDate": "2027-01-01",
+  "lastSuccessfulFetchAt": "2027-01-01T07:14:35.986Z",
   "period": {
-    "from": "2026-01-01",
-    "through": "2026-12-31"
+    "from": "2026-02-01",
+    "through": "2027-01-01"
   },
   "repositoryScope": "public-owned-nonfork-unarchived",
   "contributionScope": "github-visible-including-public-anonymous-counts",
@@ -297,161 +297,6 @@
     }
   ],
   "daily": [
-    {
-      "date": "2026-01-01",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-02",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-03",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-04",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-05",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-06",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-07",
-      "count": 1,
-      "level": "FIRST_QUARTILE"
-    },
-    {
-      "date": "2026-01-08",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-09",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-10",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-11",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-12",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-13",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-14",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-15",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-16",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-17",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-18",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-19",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-20",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-21",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-22",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-23",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-24",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-25",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-26",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-27",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-28",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-29",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-30",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2026-01-31",
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2026-02-01",
       "count": 0,
@@ -2121,10 +1966,15 @@
       "date": "2026-12-31",
       "count": 0,
       "level": "NONE"
+    },
+    {
+      "date": "2027-01-01",
+      "count": 0,
+      "level": "NONE"
     }
   ],
   "contributionTotals": {
-    "calendar": 154,
+    "calendar": 153,
     "commits": 124,
     "issues": 1,
     "pullRequests": 5,
@@ -2167,11 +2017,6 @@
     }
   ],
   "months": [
-    {
-      "month": "2026-01",
-      "count": 1,
-      "isPartial": false
-    },
     {
       "month": "2026-02",
       "count": 0,
@@ -2225,6 +2070,11 @@
     {
       "month": "2026-12",
       "count": 9,
+      "isPartial": false
+    },
+    {
+      "month": "2027-01",
+      "count": 0,
       "isPartial": true
     }
   ],
